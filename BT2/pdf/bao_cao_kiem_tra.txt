@@ -1,0 +1,58 @@
+=== NGUYEN DUC DUONG ===
+TIME CHECK: 2025-10-30 00:24:22.590246
+FILE: D:\BT2\pdf\signed.pdf
+=================================================================
+- Đã nạp chứng thư gốc từ PEM thành công.
+- Đã phát hiện vùng chữ ký: DigitalSignField
+- ByteRange: [0, 263883, 269035, 1008]
+- Dung lượng /Contents: 2575 bytes
+- Hash SHA256 được tính lại: 8cf4a4d4abc3718056cfc4d24fa33f4f78d9712f43ba4e26558a7026d349f055
+- Bắt đầu xác minh chữ ký (thử nhiều cách tương thích)...
+
+----------- Thông tin chi tiết quá trình xác minh ----------
+   Signer info
+   -----------
+   Certificate subject: "Common Name: Nguyen Duc Duong, Organization: K58KTP, Locality: Thai Nguyen, State/Province: Thai Nguyen, Country: VN"
+   Certificate SHA1 fingerprint: 635877eca8d03c20790af747e30500117987ec63
+   Certificate SHA256 fingerprint: 9d2795d37f5e218e4c147a96ead227bbf57a89385a81860213dd69faf2d8b44e
+   Trust anchor: "Common Name: Nguyen Duc Duong, Organization: K58KTP, Locality: Thai Nguyen, State/Province: Thai Nguyen, Country: VN"
+   The signer's certificate is trusted.
+   
+   
+   Integrity
+   ---------
+   The signature is cryptographically sound.
+   
+   The digest algorithm used was 'sha256'.
+   The signature mechanism used was 'sha256_rsa'.
+   
+   
+   Signing time
+   ------------
+   Signing time as reported by signer: 2025-10-29T17:19:38+00:00
+   
+   
+   Modifications
+   -------------
+   The signature covers the entire file.
+   
+   
+   Bottom line
+   -----------
+   The signature is judged VALID.
+   
+----------------------------------------------
+
+Thông tin về người ký:
+   - Tên chủ thể: Common Name: Nguyen Duc Duong, Organization: K58KTP, Locality: Thai Nguyen, State/Province: Thai Nguyen, Country: VN
+   - SHA1 Fingerprint: 63 58 77 EC A8 D0 3C 20 79 0A F7 47 E3 05 00 11 79 87 EC 63
+   - SHA256 Fingerprint: 9D 27 95 D3 7F 5E 21 8E 4C 14 7A 96 EA D2 27 BB F5 7A 89 38 5A 81 86 02 13 DD 69 FA F2 D8 B4 4E
+- Chuỗi chứng thư: ✅ Được tin cậy hoàn toàn (đã xác minh CA).
+Không có dữ liệu OCSP hoặc CRL.
+- Thời gian ký (UTC): 2025-10-29 17:19:38+00:00  → Giờ VN: 2025-10-30 00:19:38+07:00
+- Kiểm tra chỉnh sửa: ✅ Không có thay đổi nào sau khi ký.
+
+=== KẾT LUẬN CHUNG ===
+Kết quả: CHỮ KÝ HỢP LỆ — FILE VẪN NGUYÊN VẸN.
+
+Quá trình hoàn tất. Báo cáo được lưu tại: D:\BT2\pdf\bao_cao_kiem_tra.txt
